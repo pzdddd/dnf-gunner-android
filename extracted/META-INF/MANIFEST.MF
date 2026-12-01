@@ -1,0 +1,13 @@
+Manifest-Version: 1.0
+Ant-Version: Apache Ant 1.6.5
+Created-By: 1.5.0_12-b04 (Sun Microsystems Inc.)
+MIDlet-1: 地下城与勇士,/icon.png,DFGunner
+MIDlet-Install-Notify: http://g3.3g.qq.com/g/s?aid=g_install&cpid=62&g
+ ameid=102&agent=N73&feetype=S
+MicroEdition-Configuration: CLDC-1.0
+MIDlet-Vendor: Unknown
+MicroEdition-Profile: MIDP-1.0
+MIDlet-Icon: /icon.png
+MIDlet-Version: 1.0
+MIDlet-Name: 地下城与勇士
+

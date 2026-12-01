@@ -1,0 +1,51 @@
+# 构建产物
+out/
+*.apk
+*.idsig
+*.keystore
+*.dex
+*.zip
+
+# 中间素材目录（只保留当前使用的 assets_fs4）
+assets_ai4x/
+assets_hybrid/
+assets_4x_v2/
+assets_fs/
+assets_fs3/
+assets_hd/
+assets_final/
+assets_user4x/
+assets_newhero/
+assets_smart/
+assets_full/
+assets_mon/
+assets_fix2/
+assets_remake/
+assets_4x/
+assets_ai1x/
+assets_lossless/
+assets_aifix/
+assets_sharp/
+assets_mix/
+assets_export/
+patched/
+build/
+
+# 调试与对比图
+*.png
+!host/res/drawable/*.png
+!host/assets/**/*.png
+!assets_fs4/**/*.png
+!doc/**/*.png
+cur1*.png
+ai*.png
+compare*.png
+
+# 原版游戏包（版权物，不入库）
+game.jar
+地下城与勇士-枪手篇.jar
+
+# 系统文件
+.DS_Store
+Thumbs.db
+__pycache__/
